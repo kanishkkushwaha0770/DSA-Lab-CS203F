@@ -128,8 +128,8 @@ This lab file covers **50 foundational experiments** implemented in **C**, divid
 
 ```text
 DSA-Lab-CS203F/
-├── 📄 DSA_Lab_File_Anuj_Kumar_Thakur.docx   # Complete formatted lab manual (Aim, Code, Output)
-└── 📄 README.md                             # Project documentation & experiment index
+├── 📄 Lab_File.pdf                        # Complete formatted lab manual (Aim, Code, Output)
+└── 📄 README.md                        # Project documentation & experiment index
 ```
 
 ---
